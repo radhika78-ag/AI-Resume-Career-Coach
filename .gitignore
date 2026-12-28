@@ -1,0 +1,27 @@
+# Dependencies
+node_modules/
+server/node_modules/
+
+# Environment files with real secrets
+.env
+.env.local
+.env.*.local
+server/.env
+server/.env.local
+server/.env.*.local
+
+# Production build output
+dist/
+
+# SQLite runtime database files
+server/data/*.db
+server/data/*.db-shm
+server/data/*.db-wal
+
+# Private persistent uploaded resumes
+server/storage/
+
+# Logs & OS files
+*.log
+.DS_Store
+Thumbs.db

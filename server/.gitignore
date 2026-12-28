@@ -1,0 +1,15 @@
+# Environment files with real secrets
+.env
+.env.local
+.env.*.local
+
+# SQLite runtime database files
+data/*.db
+data/*.db-shm
+data/*.db-wal
+
+# Private persistent uploaded resumes
+storage/
+
+# Dependencies
+node_modules/
